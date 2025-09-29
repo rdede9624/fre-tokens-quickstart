@@ -1,0 +1,15 @@
+# Compiler files
+cache/
+out/
+
+# Ignores broadcast logs
+broadcast/
+
+node_modules/
+
+# Dotenv file
+.env
+
+# misc
+.DS_Store
+commands.md
